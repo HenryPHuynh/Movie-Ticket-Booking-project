@@ -1,1 +1,1 @@
-# SWP391_SPR24_B3W_hollywood
+Web application used to book movie tickets online.
